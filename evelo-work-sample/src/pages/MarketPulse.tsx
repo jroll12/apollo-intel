@@ -57,6 +57,9 @@ function ChartCard({
 
 const usdK = (n: number) => `$${Math.round(n / 1000)}K`;
 
+// Flip to true once the final Reel (recorded voice) is published alongside the page.
+const SHOW_REEL = false;
+
 export function MarketPulse() {
   const d = metrics.derived;
   return (
@@ -70,6 +73,7 @@ export function MarketPulse() {
         </>
       }
     >
+      {SHOW_REEL && (
       <div className="mb-6 grid items-center gap-6 rounded-xl border bg-card p-4 sm:p-6 md:grid-cols-[minmax(0,320px)_1fr]">
         <video
           className="mx-auto w-full max-w-[320px] rounded-xl bg-black"
@@ -93,6 +97,7 @@ export function MarketPulse() {
           </ul>
         </div>
       </div>
+      )}
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat value={fmtUSD(S.MEDLISPRI18057.latest.value)} label="Hamilton County median list price" sub={`${S.MEDLISPRI18057.yoyPct}% vs Oct 2025`} />
         <Stat value={S.ACTLISCOU26900.latest.value.toLocaleString()} label="Metro active listings" sub={`+${S.ACTLISCOU26900.yoyPct}% vs Oct 2025`} />

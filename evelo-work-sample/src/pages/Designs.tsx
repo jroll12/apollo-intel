@@ -4,12 +4,8 @@ import { Preview } from "@/components/Preview";
 import { AssetDrawer } from "@/components/AssetDrawer";
 import { assets, CHANNEL_LABEL, type Asset } from "@/data";
 import hamilton from "../../public/designs/hamilton-stat-card.jpg";
-import metro from "../../public/designs/metro-inventory-card.jpg";
 
-const CANVA = [
-  { src: hamilton, title: "Hamilton County stat card", note: "Market Pulse template. Swap the 4 numbers monthly." },
-  { src: metro, title: "Metro inventory card", note: "Single-stat template with a soft CTA." },
-];
+const CANVA = [{ src: hamilton, title: "Hamilton County stat card", note: "Market Pulse template. Swap the 4 numbers monthly." }];
 
 export function Designs() {
   const [open, setOpen] = useState<Asset | null>(null);
@@ -21,7 +17,7 @@ export function Designs() {
         title="Editable templates, built in Canva"
         intro="Real Canva designs that any agent can duplicate and update in minutes. Text-led on purpose: no logos, and no listing photos in spec work."
       >
-        <div className="grid gap-4 sm:grid-cols-2">
+        <div className="grid max-w-md gap-4">
           {CANVA.map((c) => (
             <figure key={c.src} className="rounded-xl border bg-card p-3">
               <img src={c.src} alt={c.title} loading="lazy" className="mx-auto w-full max-w-[360px] rounded-lg" />
