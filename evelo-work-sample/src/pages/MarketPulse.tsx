@@ -58,7 +58,7 @@ function ChartCard({
 const usdK = (n: number) => `$${Math.round(n / 1000)}K`;
 
 // Flip to true once the final Reel (recorded voice) is published alongside the page.
-const SHOW_REEL = false;
+const SHOW_REEL = true;
 
 export function MarketPulse() {
   const d = metrics.derived;
