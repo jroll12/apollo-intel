@@ -71,6 +71,22 @@ else:
     best = max(results, key=lambda r: (round(r[0], 2), r[1]))
 _, i, wav, al, _ = best
 print(f"using take {i}")
+# Refine word timings with real forced alignment (pocketsphinx), keeping the music analysis from align.py.
+try:
+    fw = os.path.join(ROOT, "data", "force-words.json")
+    subprocess.run(["python3", "-I", "scripts/force-align.py", wav, "data/s14.json", fw], check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
+    f = json.load(open(fw)); d = json.load(open(al))
+    if f["aligned"] == f["spoken"] and all(w["start"] is not None for w in f["words"]):
+        for w, fwd in zip(d["words"], f["words"]):
+            w["start"], w["end"] = round(fwd["start"], 3), round(fwd["end"], 3)
+        d["vo"]["speechEnd"] = d["words"][-1]["end"]
+        d["vo"]["alignment"] = "forced"
+        json.dump(d, open(al, "w"), indent=1)
+        print("word timings: forced alignment")
+    else:
+        print("forced alignment incomplete; keeping silence-anchored timings")
+except Exception as e:
+    print("forced alignment unavailable:", e)
 os.makedirs(os.path.join(ROOT, "public", "audio"), exist_ok=True)
 run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-c:a", "libmp3lame", "-b:a", "192k", "public/audio/vo.mp3"])
 run(["cp", al, "data/align-final.json"])

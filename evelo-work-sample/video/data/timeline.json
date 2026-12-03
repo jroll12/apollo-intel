@@ -1,1273 +1,1277 @@
 {
  "fps": 30,
- "duration": 40.5,
- "durationInFrames": 1215,
+ "duration": 42.766666666666666,
+ "durationInFrames": 1283,
  "voOffset": 0.35,
  "vo": {
-  "file": "audio/temp-vo.mp3",
-  "speechEnd": 37.31
+  "file": "/home/user/apollo-intel/evelo-work-sample/video/scripts/../audio/raw/take0.wav",
+  "speechEnd": 39.78
  },
  "music": {
   "file": "audio/music.mp3",
-  "skip": 5.5,
+  "skip": 3.233,
   "tempo": 95.7,
   "period": 0.631
  },
  "beats": [
-  0.259,
-  0.909,
-  1.536,
-  2.163,
-  2.79,
-  3.416,
-  4.043,
-  4.694,
-  5.32,
-  5.947,
-  6.574,
-  7.201,
-  7.828,
-  8.478,
-  9.105,
-  9.732,
-  10.382,
-  11.009,
-  11.636,
-  12.263,
-  12.89,
-  13.54,
-  14.167,
-  14.794,
-  15.421,
-  16.048,
-  16.675,
-  17.325,
-  17.952,
-  18.579,
-  19.206,
-  19.856,
-  20.483,
-  21.11,
-  21.737,
-  22.364,
-  22.991,
-  23.641,
-  24.268,
-  24.895,
-  25.522,
-  26.172,
-  26.799,
-  27.426,
-  28.053,
-  28.703,
-  29.307
+  0,
+  0.631,
+  1.263,
+  1.894,
+  2.526,
+  3.176,
+  3.803,
+  4.43,
+  5.057,
+  5.683,
+  6.31,
+  6.961,
+  7.587,
+  8.214,
+  8.841,
+  9.468,
+  10.095,
+  10.745,
+  11.372,
+  11.999,
+  12.649,
+  13.276,
+  13.903,
+  14.53,
+  15.157,
+  15.807,
+  16.434,
+  17.061,
+  17.688,
+  18.315,
+  18.942,
+  19.592,
+  20.219,
+  20.846,
+  21.473,
+  22.123,
+  22.75,
+  23.377,
+  24.004,
+  24.631,
+  25.258,
+  25.908,
+  26.535,
+  27.162,
+  27.789,
+  28.439,
+  29.066,
+  29.693,
+  30.32,
+  30.97,
+  31.574
  ],
  "scenes": [
   {
    "id": "hook",
    "start": 0,
-   "end": 4.54,
-   "beatNear": 0.259
+   "end": 5.05,
+   "beatNear": 0
   },
   {
    "id": "price",
-   "start": 4.54,
-   "end": 12.46,
-   "beatNear": 4.694
+   "start": 5.05,
+   "end": 13.33,
+   "beatNear": 5.057
   },
   {
    "id": "inventory",
-   "start": 12.46,
-   "end": 19.66,
-   "beatNear": 12.263
+   "start": 13.33,
+   "end": 21.36,
+   "beatNear": 13.276
   },
   {
    "id": "comps",
-   "start": 19.66,
-   "end": 27.8,
-   "beatNear": 19.856
+   "start": 21.36,
+   "end": 28.87,
+   "beatNear": 21.473
   },
   {
    "id": "asking",
-   "start": 27.8,
-   "end": 31.43,
-   "beatNear": 28.053
+   "start": 28.87,
+   "end": 33.54,
+   "beatNear": 29.066
   },
   {
    "id": "cta",
-   "start": 31.43,
-   "end": 40.5,
-   "beatNear": 29.307
+   "start": 33.54,
+   "end": 42.767,
+   "beatNear": 31.574
   }
  ],
  "words": [
   {
    "text": "What",
-   "start": 0.41,
-   "end": 0.602
+   "start": 0.52,
+   "end": 0.64
   },
   {
    "text": "should",
-   "start": 0.602,
-   "end": 0.794
+   "start": 0.65,
+   "end": 0.8
   },
   {
    "text": "you",
-   "start": 0.794,
-   "end": 0.986
+   "start": 0.81,
+   "end": 0.99
   },
   {
    "text": "list",
-   "start": 0.986,
-   "end": 1.178
+   "start": 1,
+   "end": 1.31
   },
   {
    "text": "your",
-   "start": 1.178,
-   "end": 1.37
+   "start": 1.32,
+   "end": 1.45
   },
   {
    "text": "Fishers",
-   "start": 1.37,
-   "end": 1.754
+   "start": 1.46,
+   "end": 1.82
   },
   {
    "text": "or",
-   "start": 1.754,
-   "end": 1.946
+   "start": 1.83,
+   "end": 1.94
   },
   {
    "text": "Carmel",
-   "start": 1.946,
-   "end": 2.33
+   "start": 1.95,
+   "end": 2.3
   },
   {
    "text": "home",
-   "start": 2.33,
-   "end": 2.522
+   "start": 2.31,
+   "end": 2.59
   },
   {
    "text": "for",
-   "start": 2.522,
-   "end": 2.714
+   "start": 2.6,
+   "end": 2.98
   },
   {
    "text": "this",
-   "start": 2.714,
-   "end": 2.906
+   "start": 2.99,
+   "end": 3.27
   },
   {
    "text": "winter?",
-   "start": 2.906,
-   "end": 3.29
+   "start": 3.28,
+   "end": 3.71
   },
   {
    "text": "Start",
-   "start": 3.68,
-   "end": 3.97
+   "start": 4.1,
+   "end": 4.37
   },
   {
    "text": "here.",
-   "start": 3.97,
-   "end": 4.26
+   "start": 4.38,
+   "end": 4.78
   },
   {
    "text": "Hamilton",
-   "start": 4.79,
-   "end": 5.384
+   "start": 5.3,
+   "end": 5.67
   },
   {
    "text": "County's",
-   "start": 5.384,
-   "end": 5.78
+   "start": 5.68,
+   "end": 6.04
   },
   {
    "text": "median",
-   "start": 5.78,
-   "end": 6.175
+   "start": 6.05,
+   "end": 6.42
   },
   {
    "text": "list",
-   "start": 6.175,
-   "end": 6.373
+   "start": 6.43,
+   "end": 6.75
   },
   {
    "text": "price",
-   "start": 6.373,
-   "end": 6.571
+   "start": 6.76,
+   "end": 7.09
   },
   {
    "text": "was",
-   "start": 6.571,
-   "end": 6.769
+   "start": 7.1,
+   "end": 7.31
   },
   {
    "text": "$445,000",
-   "start": 6.769,
-   "end": 8.748
+   "start": 7.32,
+   "end": 9.16
   },
   {
    "text": "in",
-   "start": 8.748,
-   "end": 8.946
+   "start": 9.17,
+   "end": 9.23
   },
   {
    "text": "October,",
-   "start": 8.946,
-   "end": 9.54
+   "start": 9.24,
+   "end": 9.81
   },
   {
    "text": "down",
-   "start": 9.86,
-   "end": 10.075
+   "start": 10.3,
+   "end": 10.51
   },
   {
    "text": "6.3%",
-   "start": 10.075,
-   "end": 11.153
+   "start": 10.52,
+   "end": 11.88
   },
   {
    "text": "from",
-   "start": 11.153,
-   "end": 11.368
+   "start": 11.89,
+   "end": 12.05
   },
   {
    "text": "a",
-   "start": 11.368,
-   "end": 11.584
+   "start": 12.06,
+   "end": 12.08
   },
   {
    "text": "year",
-   "start": 11.584,
-   "end": 11.799
+   "start": 12.09,
+   "end": 12.34
   },
   {
    "text": "earlier.",
-   "start": 11.799,
-   "end": 12.23
+   "start": 12.35,
+   "end": 12.87
   },
   {
    "text": "Buyers",
-   "start": 12.71,
-   "end": 12.909
+   "start": 13.58,
+   "end": 13.93
   },
   {
    "text": "also",
-   "start": 12.909,
-   "end": 13.306
+   "start": 13.94,
+   "end": 14.31
   },
   {
    "text": "have",
-   "start": 13.306,
-   "end": 13.505
+   "start": 14.32,
+   "end": 14.59
   },
   {
    "text": "more",
-   "start": 13.505,
-   "end": 13.703
+   "start": 14.6,
+   "end": 14.83
   },
   {
    "text": "homes",
-   "start": 13.703,
-   "end": 14.101
+   "start": 14.84,
+   "end": 15.16
   },
   {
    "text": "to",
-   "start": 14.101,
-   "end": 14.299
+   "start": 15.17,
+   "end": 15.26
   },
   {
    "text": "compare",
-   "start": 14.299,
-   "end": 14.697
+   "start": 15.27,
+   "end": 15.85
   },
   {
    "text": "than",
-   "start": 14.697,
-   "end": 14.895
+   "start": 15.86,
+   "end": 15.99
   },
   {
    "text": "they",
-   "start": 14.895,
-   "end": 15.094
+   "start": 16,
+   "end": 16.08
   },
   {
    "text": "did",
-   "start": 15.094,
-   "end": 15.293
+   "start": 16.09,
+   "end": 16.25
   },
   {
    "text": "last",
-   "start": 15.293,
-   "end": 15.491
+   "start": 16.26,
+   "end": 16.54
   },
   {
    "text": "fall,",
-   "start": 15.491,
-   "end": 15.69
+   "start": 16.55,
+   "end": 16.99
   },
   {
    "text": "so",
-   "start": 15.96,
-   "end": 16.182
+   "start": 17.31,
+   "end": 17.43
   },
   {
    "text": "they",
-   "start": 16.182,
-   "end": 16.404
+   "start": 17.44,
+   "end": 17.54
   },
   {
    "text": "notice",
-   "start": 16.404,
-   "end": 16.847
+   "start": 17.55,
+   "end": 17.91
   },
   {
    "text": "fast",
-   "start": 16.848,
-   "end": 17.069
+   "start": 17.92,
+   "end": 18.35
   },
   {
    "text": "when",
-   "start": 17.069,
-   "end": 17.291
+   "start": 18.36,
+   "end": 18.48
   },
   {
    "text": "a",
-   "start": 17.291,
-   "end": 17.513
+   "start": 18.49,
+   "end": 18.52
   },
   {
    "text": "price",
-   "start": 17.513,
-   "end": 17.735
+   "start": 18.53,
+   "end": 18.92
   },
   {
    "text": "was",
-   "start": 17.735,
-   "end": 17.957
+   "start": 18.93,
+   "end": 19.05
   },
   {
    "text": "set",
-   "start": 17.957,
-   "end": 18.179
+   "start": 19.06,
+   "end": 19.56
   },
   {
    "text": "from",
-   "start": 18.179,
-   "end": 18.401
+   "start": 19.57,
+   "end": 19.71
   },
   {
    "text": "last",
-   "start": 18.401,
-   "end": 18.622
+   "start": 19.72,
+   "end": 19.95
   },
   {
    "text": "spring's",
-   "start": 18.623,
-   "end": 18.844
+   "start": 19.96,
+   "end": 20.32
   },
   {
    "text": "headlines.",
-   "start": 18.844,
-   "end": 19.51
+   "start": 20.33,
+   "end": 20.98
   },
   {
    "text": "A",
-   "start": 19.91,
-   "end": 20.095
+   "start": 21.61,
+   "end": 21.67
   },
   {
    "text": "price",
-   "start": 20.095,
-   "end": 20.28
+   "start": 21.68,
+   "end": 21.94
   },
   {
    "text": "built",
-   "start": 20.28,
-   "end": 20.465
+   "start": 21.95,
+   "end": 22.17
   },
   {
    "text": "from",
-   "start": 20.465,
-   "end": 20.65
+   "start": 22.18,
+   "end": 22.32
   },
   {
    "text": "today's",
-   "start": 20.65,
-   "end": 21.02
+   "start": 22.33,
+   "end": 22.71
   },
   {
    "text": "comparable",
-   "start": 21.02,
-   "end": 21.76
+   "start": 22.72,
+   "end": 23.14
   },
   {
    "text": "homes,",
-   "start": 21.76,
-   "end": 22.13
+   "start": 23.15,
+   "end": 23.7
   },
   {
    "text": "on",
-   "start": 22.36,
-   "end": 22.554
+   "start": 23.96,
+   "end": 24.09
   },
   {
    "text": "your",
-   "start": 22.554,
-   "end": 22.747
+   "start": 24.1,
+   "end": 24.27
   },
   {
    "text": "street",
-   "start": 22.747,
-   "end": 22.941
+   "start": 24.28,
+   "end": 24.84
   },
   {
    "text": "and",
-   "start": 22.941,
-   "end": 23.135
+   "start": 24.85,
+   "end": 24.95
   },
   {
    "text": "in",
-   "start": 23.135,
-   "end": 23.328
+   "start": 24.96,
+   "end": 25.06
   },
   {
    "text": "your",
-   "start": 23.328,
-   "end": 23.522
+   "start": 25.07,
+   "end": 25.26
   },
   {
    "text": "home's",
-   "start": 23.522,
-   "end": 23.909
+   "start": 25.27,
+   "end": 25.52
   },
   {
    "text": "condition,",
-   "start": 23.909,
-   "end": 24.49
+   "start": 25.53,
+   "end": 26.14
   },
   {
    "text": "gives",
-   "start": 24.71,
-   "end": 25.265
+   "start": 26.57,
+   "end": 26.78
   },
   {
    "text": "buyers",
-   "start": 25.265,
-   "end": 25.542
+   "start": 26.79,
+   "end": 27.14
   },
   {
    "text": "a",
-   "start": 25.542,
-   "end": 25.819
+   "start": 27.15,
+   "end": 27.17
   },
   {
    "text": "reason",
-   "start": 25.819,
-   "end": 26.374
+   "start": 27.18,
+   "end": 27.47
   },
   {
    "text": "to",
-   "start": 26.374,
-   "end": 26.651
+   "start": 27.48,
+   "end": 27.55
   },
   {
    "text": "book",
-   "start": 26.651,
-   "end": 26.928
+   "start": 27.56,
+   "end": 27.8
   },
   {
    "text": "the",
-   "start": 26.928,
-   "end": 27.205
+   "start": 27.81,
+   "end": 27.87
   },
   {
    "text": "showing.",
-   "start": 27.206,
-   "end": 27.76
+   "start": 27.88,
+   "end": 28.31
   },
   {
    "text": "One",
-   "start": 28.05,
-   "end": 28.234
+   "start": 29.12,
+   "end": 29.27
   },
   {
    "text": "note:",
-   "start": 28.234,
-   "end": 28.417
+   "start": 29.28,
+   "end": 29.79
   },
   {
    "text": "these",
-   "start": 28.418,
-   "end": 28.601
+   "start": 30.03,
+   "end": 30.22
   },
   {
    "text": "are",
-   "start": 28.601,
-   "end": 28.785
+   "start": 30.23,
+   "end": 30.35
   },
   {
    "text": "asking",
-   "start": 28.785,
-   "end": 29.152
+   "start": 30.36,
+   "end": 30.82
   },
   {
    "text": "prices,",
-   "start": 29.153,
-   "end": 29.52
+   "start": 30.83,
+   "end": 31.37
   },
   {
    "text": "not",
-   "start": 29.75,
-   "end": 29.961
+   "start": 31.63,
+   "end": 31.78
   },
   {
    "text": "what",
-   "start": 29.961,
-   "end": 30.173
+   "start": 31.79,
+   "end": 31.92
   },
   {
    "text": "homes",
-   "start": 30.173,
-   "end": 30.596
+   "start": 31.93,
+   "end": 32.24
   },
   {
    "text": "closed",
-   "start": 30.596,
-   "end": 31.019
+   "start": 32.25,
+   "end": 32.62
   },
   {
    "text": "for.",
-   "start": 31.019,
-   "end": 31.23
+   "start": 32.63,
+   "end": 32.97
   },
   {
    "text": "Call",
-   "start": 31.68,
-   "end": 31.905
+   "start": 33.79,
+   "end": 34.01
   },
   {
    "text": "317-863-9011",
-   "start": 31.905,
-   "end": 34.608
+   "start": 34.02,
+   "end": 37.16
   },
   {
    "text": "and",
-   "start": 34.608,
-   "end": 34.833
+   "start": 37.17,
+   "end": 37.45
   },
   {
    "text": "ask",
-   "start": 34.833,
-   "end": 35.058
+   "start": 37.46,
+   "end": 37.74
   },
   {
    "text": "for",
-   "start": 35.058,
-   "end": 35.283
+   "start": 37.75,
+   "end": 37.88
   },
   {
    "text": "a",
-   "start": 35.283,
-   "end": 35.508
+   "start": 37.89,
+   "end": 37.91
   },
   {
    "text": "winter",
-   "start": 35.508,
-   "end": 35.959
+   "start": 37.92,
+   "end": 38.28
   },
   {
    "text": "pricing",
-   "start": 35.959,
-   "end": 36.409
+   "start": 38.29,
+   "end": 38.67
   },
   {
    "text": "check",
-   "start": 36.409,
-   "end": 36.634
+   "start": 38.68,
+   "end": 39.1
   },
   {
    "text": "on",
-   "start": 36.634,
-   "end": 36.86
+   "start": 39.11,
+   "end": 39.29
   },
   {
    "text": "your",
-   "start": 36.86,
-   "end": 37.085
+   "start": 39.3,
+   "end": 39.5
   },
   {
    "text": "home.",
-   "start": 37.085,
-   "end": 37.31
+   "start": 39.51,
+   "end": 39.78
   }
  ],
  "phrases": [
   {
    "text": "What should you list",
-   "start": 0.41,
-   "end": 1.178,
+   "start": 0.52,
+   "end": 1.31,
    "words": [
     {
      "text": "What",
-     "start": 0.41,
-     "end": 0.602
+     "start": 0.52,
+     "end": 0.64
     },
     {
      "text": "should",
-     "start": 0.602,
-     "end": 0.794
+     "start": 0.65,
+     "end": 0.8
     },
     {
      "text": "you",
-     "start": 0.794,
-     "end": 0.986
+     "start": 0.81,
+     "end": 0.99
     },
     {
      "text": "list",
-     "start": 0.986,
-     "end": 1.178
+     "start": 1,
+     "end": 1.31
     }
    ]
   },
   {
    "text": "your Fishers or Carmel home",
-   "start": 1.178,
-   "end": 2.522,
+   "start": 1.32,
+   "end": 2.59,
    "words": [
     {
      "text": "your",
-     "start": 1.178,
-     "end": 1.37
+     "start": 1.32,
+     "end": 1.45
     },
     {
      "text": "Fishers",
-     "start": 1.37,
-     "end": 1.754
+     "start": 1.46,
+     "end": 1.82
     },
     {
      "text": "or",
-     "start": 1.754,
-     "end": 1.946
+     "start": 1.83,
+     "end": 1.94
     },
     {
      "text": "Carmel",
-     "start": 1.946,
-     "end": 2.33
+     "start": 1.95,
+     "end": 2.3
     },
     {
      "text": "home",
-     "start": 2.33,
-     "end": 2.522
+     "start": 2.31,
+     "end": 2.59
     }
    ]
   },
   {
    "text": "for this winter?",
-   "start": 2.522,
-   "end": 3.29,
+   "start": 2.6,
+   "end": 3.71,
    "words": [
     {
      "text": "for",
-     "start": 2.522,
-     "end": 2.714
+     "start": 2.6,
+     "end": 2.98
     },
     {
      "text": "this",
-     "start": 2.714,
-     "end": 2.906
+     "start": 2.99,
+     "end": 3.27
     },
     {
      "text": "winter?",
-     "start": 2.906,
-     "end": 3.29
+     "start": 3.28,
+     "end": 3.71
     }
    ]
   },
   {
    "text": "Start here.",
-   "start": 3.68,
-   "end": 4.26,
+   "start": 4.1,
+   "end": 4.78,
    "words": [
     {
      "text": "Start",
-     "start": 3.68,
-     "end": 3.97
+     "start": 4.1,
+     "end": 4.37
     },
     {
      "text": "here.",
-     "start": 3.97,
-     "end": 4.26
+     "start": 4.38,
+     "end": 4.78
     }
    ]
   },
   {
    "text": "Hamilton County's median list price",
-   "start": 4.79,
-   "end": 6.571,
+   "start": 5.3,
+   "end": 7.09,
    "words": [
     {
      "text": "Hamilton",
-     "start": 4.79,
-     "end": 5.384
+     "start": 5.3,
+     "end": 5.67
     },
     {
      "text": "County's",
-     "start": 5.384,
-     "end": 5.78
+     "start": 5.68,
+     "end": 6.04
     },
     {
      "text": "median",
-     "start": 5.78,
-     "end": 6.175
+     "start": 6.05,
+     "end": 6.42
     },
     {
      "text": "list",
-     "start": 6.175,
-     "end": 6.373
+     "start": 6.43,
+     "end": 6.75
     },
     {
      "text": "price",
-     "start": 6.373,
-     "end": 6.571
+     "start": 6.76,
+     "end": 7.09
     }
    ]
   },
   {
    "text": "was $445,000 in October,",
-   "start": 6.571,
-   "end": 9.54,
+   "start": 7.1,
+   "end": 9.81,
    "words": [
     {
      "text": "was",
-     "start": 6.571,
-     "end": 6.769
+     "start": 7.1,
+     "end": 7.31
     },
     {
      "text": "$445,000",
-     "start": 6.769,
-     "end": 8.748
+     "start": 7.32,
+     "end": 9.16
     },
     {
      "text": "in",
-     "start": 8.748,
-     "end": 8.946
+     "start": 9.17,
+     "end": 9.23
     },
     {
      "text": "October,",
-     "start": 8.946,
-     "end": 9.54
+     "start": 9.24,
+     "end": 9.81
     }
    ]
   },
   {
    "text": "down 6.3% from a year earlier.",
-   "start": 9.86,
-   "end": 12.23,
+   "start": 10.3,
+   "end": 12.87,
    "words": [
     {
      "text": "down",
-     "start": 9.86,
-     "end": 10.075
+     "start": 10.3,
+     "end": 10.51
     },
     {
      "text": "6.3%",
-     "start": 10.075,
-     "end": 11.153
+     "start": 10.52,
+     "end": 11.88
     },
     {
      "text": "from",
-     "start": 11.153,
-     "end": 11.368
+     "start": 11.89,
+     "end": 12.05
     },
     {
      "text": "a",
-     "start": 11.368,
-     "end": 11.584
+     "start": 12.06,
+     "end": 12.08
     },
     {
      "text": "year",
-     "start": 11.584,
-     "end": 11.799
+     "start": 12.09,
+     "end": 12.34
     },
     {
      "text": "earlier.",
-     "start": 11.799,
-     "end": 12.23
+     "start": 12.35,
+     "end": 12.87
     }
    ]
   },
   {
    "text": "Buyers also have more homes to compare",
-   "start": 12.71,
-   "end": 14.697,
+   "start": 13.58,
+   "end": 15.85,
    "words": [
     {
      "text": "Buyers",
-     "start": 12.71,
-     "end": 12.909
+     "start": 13.58,
+     "end": 13.93
     },
     {
      "text": "also",
-     "start": 12.909,
-     "end": 13.306
+     "start": 13.94,
+     "end": 14.31
     },
     {
      "text": "have",
-     "start": 13.306,
-     "end": 13.505
+     "start": 14.32,
+     "end": 14.59
     },
     {
      "text": "more",
-     "start": 13.505,
-     "end": 13.703
+     "start": 14.6,
+     "end": 14.83
     },
     {
      "text": "homes",
-     "start": 13.703,
-     "end": 14.101
+     "start": 14.84,
+     "end": 15.16
     },
     {
      "text": "to",
-     "start": 14.101,
-     "end": 14.299
+     "start": 15.17,
+     "end": 15.26
     },
     {
      "text": "compare",
-     "start": 14.299,
-     "end": 14.697
+     "start": 15.27,
+     "end": 15.85
     }
    ]
   },
   {
    "text": "than they did last fall,",
-   "start": 14.697,
-   "end": 15.69,
+   "start": 15.86,
+   "end": 16.99,
    "words": [
     {
      "text": "than",
-     "start": 14.697,
-     "end": 14.895
+     "start": 15.86,
+     "end": 15.99
     },
     {
      "text": "they",
-     "start": 14.895,
-     "end": 15.094
+     "start": 16,
+     "end": 16.08
     },
     {
      "text": "did",
-     "start": 15.094,
-     "end": 15.293
+     "start": 16.09,
+     "end": 16.25
     },
     {
      "text": "last",
-     "start": 15.293,
-     "end": 15.491
+     "start": 16.26,
+     "end": 16.54
     },
     {
      "text": "fall,",
-     "start": 15.491,
-     "end": 15.69
+     "start": 16.55,
+     "end": 16.99
     }
    ]
   },
   {
    "text": "so they notice fast",
-   "start": 15.96,
-   "end": 17.069,
+   "start": 17.31,
+   "end": 18.35,
    "words": [
     {
      "text": "so",
-     "start": 15.96,
-     "end": 16.182
+     "start": 17.31,
+     "end": 17.43
     },
     {
      "text": "they",
-     "start": 16.182,
-     "end": 16.404
+     "start": 17.44,
+     "end": 17.54
     },
     {
      "text": "notice",
-     "start": 16.404,
-     "end": 16.847
+     "start": 17.55,
+     "end": 17.91
     },
     {
      "text": "fast",
-     "start": 16.848,
-     "end": 17.069
+     "start": 17.92,
+     "end": 18.35
     }
    ]
   },
   {
    "text": "when a price was set",
-   "start": 17.069,
-   "end": 18.179,
+   "start": 18.36,
+   "end": 19.56,
    "words": [
     {
      "text": "when",
-     "start": 17.069,
-     "end": 17.291
+     "start": 18.36,
+     "end": 18.48
     },
     {
      "text": "a",
-     "start": 17.291,
-     "end": 17.513
+     "start": 18.49,
+     "end": 18.52
     },
     {
      "text": "price",
-     "start": 17.513,
-     "end": 17.735
+     "start": 18.53,
+     "end": 18.92
     },
     {
      "text": "was",
-     "start": 17.735,
-     "end": 17.957
+     "start": 18.93,
+     "end": 19.05
     },
     {
      "text": "set",
-     "start": 17.957,
-     "end": 18.179
+     "start": 19.06,
+     "end": 19.56
     }
    ]
   },
   {
    "text": "from last spring's headlines.",
-   "start": 18.179,
-   "end": 19.51,
+   "start": 19.57,
+   "end": 20.98,
    "words": [
     {
      "text": "from",
-     "start": 18.179,
-     "end": 18.401
+     "start": 19.57,
+     "end": 19.71
     },
     {
      "text": "last",
-     "start": 18.401,
-     "end": 18.622
+     "start": 19.72,
+     "end": 19.95
     },
     {
      "text": "spring's",
-     "start": 18.623,
-     "end": 18.844
+     "start": 19.96,
+     "end": 20.32
     },
     {
      "text": "headlines.",
-     "start": 18.844,
-     "end": 19.51
+     "start": 20.33,
+     "end": 20.98
     }
    ]
   },
   {
    "text": "A price built from",
-   "start": 19.91,
-   "end": 20.65,
+   "start": 21.61,
+   "end": 22.32,
    "words": [
     {
      "text": "A",
-     "start": 19.91,
-     "end": 20.095
+     "start": 21.61,
+     "end": 21.67
     },
     {
      "text": "price",
-     "start": 20.095,
-     "end": 20.28
+     "start": 21.68,
+     "end": 21.94
     },
     {
      "text": "built",
-     "start": 20.28,
-     "end": 20.465
+     "start": 21.95,
+     "end": 22.17
     },
     {
      "text": "from",
-     "start": 20.465,
-     "end": 20.65
+     "start": 22.18,
+     "end": 22.32
     }
    ]
   },
   {
    "text": "today's comparable homes,",
-   "start": 20.65,
-   "end": 22.13,
+   "start": 22.33,
+   "end": 23.7,
    "words": [
     {
      "text": "today's",
-     "start": 20.65,
-     "end": 21.02
+     "start": 22.33,
+     "end": 22.71
     },
     {
      "text": "comparable",
-     "start": 21.02,
-     "end": 21.76
+     "start": 22.72,
+     "end": 23.14
     },
     {
      "text": "homes,",
-     "start": 21.76,
-     "end": 22.13
+     "start": 23.15,
+     "end": 23.7
     }
    ]
   },
   {
    "text": "on your street",
-   "start": 22.36,
-   "end": 22.941,
+   "start": 23.96,
+   "end": 24.84,
    "words": [
     {
      "text": "on",
-     "start": 22.36,
-     "end": 22.554
+     "start": 23.96,
+     "end": 24.09
     },
     {
      "text": "your",
-     "start": 22.554,
-     "end": 22.747
+     "start": 24.1,
+     "end": 24.27
     },
     {
      "text": "street",
-     "start": 22.747,
-     "end": 22.941
+     "start": 24.28,
+     "end": 24.84
     }
    ]
   },
   {
    "text": "and in your home's condition,",
-   "start": 22.941,
-   "end": 24.49,
+   "start": 24.85,
+   "end": 26.14,
    "words": [
     {
      "text": "and",
-     "start": 22.941,
-     "end": 23.135
+     "start": 24.85,
+     "end": 24.95
     },
     {
      "text": "in",
-     "start": 23.135,
-     "end": 23.328
+     "start": 24.96,
+     "end": 25.06
     },
     {
      "text": "your",
-     "start": 23.328,
-     "end": 23.522
+     "start": 25.07,
+     "end": 25.26
     },
     {
      "text": "home's",
-     "start": 23.522,
-     "end": 23.909
+     "start": 25.27,
+     "end": 25.52
     },
     {
      "text": "condition,",
-     "start": 23.909,
-     "end": 24.49
+     "start": 25.53,
+     "end": 26.14
     }
    ]
   },
   {
    "text": "gives buyers a reason",
-   "start": 24.71,
-   "end": 26.374,
+   "start": 26.57,
+   "end": 27.47,
    "words": [
     {
      "text": "gives",
-     "start": 24.71,
-     "end": 25.265
+     "start": 26.57,
+     "end": 26.78
     },
     {
      "text": "buyers",
-     "start": 25.265,
-     "end": 25.542
+     "start": 26.79,
+     "end": 27.14
     },
     {
      "text": "a",
-     "start": 25.542,
-     "end": 25.819
+     "start": 27.15,
+     "end": 27.17
     },
     {
      "text": "reason",
-     "start": 25.819,
-     "end": 26.374
+     "start": 27.18,
+     "end": 27.47
     }
    ]
   },
   {
    "text": "to book the showing.",
-   "start": 26.374,
-   "end": 27.76,
+   "start": 27.48,
+   "end": 28.31,
    "words": [
     {
      "text": "to",
-     "start": 26.374,
-     "end": 26.651
+     "start": 27.48,
+     "end": 27.55
     },
     {
      "text": "book",
-     "start": 26.651,
-     "end": 26.928
+     "start": 27.56,
+     "end": 27.8
     },
     {
      "text": "the",
-     "start": 26.928,
-     "end": 27.205
+     "start": 27.81,
+     "end": 27.87
     },
     {
      "text": "showing.",
-     "start": 27.206,
-     "end": 27.76
+     "start": 27.88,
+     "end": 28.31
     }
    ]
   },
   {
    "text": "One note:",
-   "start": 28.05,
-   "end": 28.417,
+   "start": 29.12,
+   "end": 29.79,
    "words": [
     {
      "text": "One",
-     "start": 28.05,
-     "end": 28.234
+     "start": 29.12,
+     "end": 29.27
     },
     {
      "text": "note:",
-     "start": 28.234,
-     "end": 28.417
+     "start": 29.28,
+     "end": 29.79
     }
    ]
   },
   {
    "text": "these are asking prices,",
-   "start": 28.418,
-   "end": 29.52,
+   "start": 30.03,
+   "end": 31.37,
    "words": [
     {
      "text": "these",
-     "start": 28.418,
-     "end": 28.601
+     "start": 30.03,
+     "end": 30.22
     },
     {
      "text": "are",
-     "start": 28.601,
-     "end": 28.785
+     "start": 30.23,
+     "end": 30.35
     },
     {
      "text": "asking",
-     "start": 28.785,
-     "end": 29.152
+     "start": 30.36,
+     "end": 30.82
     },
     {
      "text": "prices,",
-     "start": 29.153,
-     "end": 29.52
+     "start": 30.83,
+     "end": 31.37
     }
    ]
   },
   {
    "text": "not what homes closed for.",
-   "start": 29.75,
-   "end": 31.23,
+   "start": 31.63,
+   "end": 32.97,
    "words": [
     {
      "text": "not",
-     "start": 29.75,
-     "end": 29.961
+     "start": 31.63,
+     "end": 31.78
     },
     {
      "text": "what",
-     "start": 29.961,
-     "end": 30.173
+     "start": 31.79,
+     "end": 31.92
     },
     {
      "text": "homes",
-     "start": 30.173,
-     "end": 30.596
+     "start": 31.93,
+     "end": 32.24
     },
     {
      "text": "closed",
-     "start": 30.596,
-     "end": 31.019
+     "start": 32.25,
+     "end": 32.62
     },
     {
      "text": "for.",
-     "start": 31.019,
-     "end": 31.23
+     "start": 32.63,
+     "end": 32.97
     }
    ]
   },
   {
    "text": "Call 317-863-9011",
-   "start": 31.68,
-   "end": 34.608,
+   "start": 33.79,
+   "end": 37.16,
    "words": [
     {
      "text": "Call",
-     "start": 31.68,
-     "end": 31.905
+     "start": 33.79,
+     "end": 34.01
     },
     {
      "text": "317-863-9011",
-     "start": 31.905,
-     "end": 34.608
+     "start": 34.02,
+     "end": 37.16
     }
    ]
   },
   {
    "text": "and ask for a winter",
-   "start": 34.608,
-   "end": 35.959,
+   "start": 37.17,
+   "end": 38.28,
    "words": [
     {
      "text": "and",
-     "start": 34.608,
-     "end": 34.833
+     "start": 37.17,
+     "end": 37.45
     },
     {
      "text": "ask",
-     "start": 34.833,
-     "end": 35.058
+     "start": 37.46,
+     "end": 37.74
     },
     {
      "text": "for",
-     "start": 35.058,
-     "end": 35.283
+     "start": 37.75,
+     "end": 37.88
     },
     {
      "text": "a",
-     "start": 35.283,
-     "end": 35.508
+     "start": 37.89,
+     "end": 37.91
     },
     {
      "text": "winter",
-     "start": 35.508,
-     "end": 35.959
+     "start": 37.92,
+     "end": 38.28
     }
    ]
   },
   {
    "text": "pricing check on your home.",
-   "start": 35.959,
-   "end": 37.31,
+   "start": 38.29,
+   "end": 39.78,
    "words": [
     {
      "text": "pricing",
-     "start": 35.959,
-     "end": 36.409
+     "start": 38.29,
+     "end": 38.67
     },
     {
      "text": "check",
-     "start": 36.409,
-     "end": 36.634
+     "start": 38.68,
+     "end": 39.1
     },
     {
      "text": "on",
-     "start": 36.634,
-     "end": 36.86
+     "start": 39.11,
+     "end": 39.29
     },
     {
      "text": "your",
-     "start": 36.86,
-     "end": 37.085
+     "start": 39.3,
+     "end": 39.5
     },
     {
      "text": "home.",
-     "start": 37.085,
-     "end": 37.31
+     "start": 39.51,
+     "end": 39.78
     }
    ]
   }
@@ -1280,130 +1284,130 @@
   },
   {
    "file": "whoosh",
-   "at": 4.09,
+   "at": 4.6,
    "gain": 0.4
   },
   {
    "file": "whoosh",
-   "at": 12.01,
+   "at": 12.88,
    "gain": 0.4
   },
   {
    "file": "whoosh",
-   "at": 19.21,
+   "at": 20.91,
    "gain": 0.4
   },
   {
    "file": "whoosh",
-   "at": 27.35,
+   "at": 28.42,
    "gain": 0.4
   },
   {
    "file": "whoosh",
-   "at": 30.98,
+   "at": 33.09,
    "gain": 0.4
   },
   {
    "file": "riser",
-   "at": 5.169,
+   "at": 5.72,
    "gain": 0.35
   },
   {
    "file": "impact",
-   "at": 6.769,
+   "at": 7.32,
    "gain": 0.7
   },
   {
    "file": "tick",
-   "at": 13.66,
+   "at": 14.53,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 14.273,
+   "at": 15.143,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 14.692,
+   "at": 15.562,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 15.058,
+   "at": 15.928,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 15.395,
+   "at": 16.265,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 15.711,
+   "at": 16.581,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 16.012,
+   "at": 16.882,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 16.3,
+   "at": 17.17,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 16.578,
+   "at": 17.448,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 16.848,
+   "at": 17.718,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 17.11,
+   "at": 17.98,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 17.365,
+   "at": 18.235,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 17.615,
+   "at": 18.485,
    "gain": 0.18
   },
   {
    "file": "tick",
-   "at": 17.86,
+   "at": 18.73,
    "gain": 0.18
   },
   {
    "file": "impact",
-   "at": 18.06,
+   "at": 18.93,
    "gain": 0.45
   },
   {
    "file": "shimmer",
-   "at": 31.78,
+   "at": 33.89,
    "gain": 0.35
   }
  ],
  "keyTimes": {
-  "fishers": 1.37,
-  "carmel": 1.946,
-  "price": 6.769,
-  "down": 9.86,
-  "compare": 14.299,
-  "comparable": 21.02,
-  "street": 22.747,
-  "showing": 27.206,
-  "asking": 28.785,
-  "call": 31.68
+  "fishers": 1.46,
+  "carmel": 1.95,
+  "price": 7.32,
+  "down": 10.3,
+  "compare": 15.27,
+  "comparable": 22.72,
+  "street": 24.28,
+  "showing": 27.88,
+  "asking": 30.36,
+  "call": 33.79
  }
 }

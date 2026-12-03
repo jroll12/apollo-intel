@@ -1,0 +1,606 @@
+{
+ "words": [
+  {
+   "i": 0,
+   "text": "What",
+   "start": 0.17,
+   "end": 0.29
+  },
+  {
+   "i": 1,
+   "text": "should",
+   "start": 0.3,
+   "end": 0.45
+  },
+  {
+   "i": 2,
+   "text": "you",
+   "start": 0.46,
+   "end": 0.64
+  },
+  {
+   "i": 3,
+   "text": "list",
+   "start": 0.65,
+   "end": 0.96
+  },
+  {
+   "i": 4,
+   "text": "your",
+   "start": 0.97,
+   "end": 1.1
+  },
+  {
+   "i": 5,
+   "text": "Fishers",
+   "start": 1.11,
+   "end": 1.47
+  },
+  {
+   "i": 6,
+   "text": "or",
+   "start": 1.48,
+   "end": 1.59
+  },
+  {
+   "i": 7,
+   "text": "Carmel",
+   "start": 1.6,
+   "end": 1.95
+  },
+  {
+   "i": 8,
+   "text": "home",
+   "start": 1.96,
+   "end": 2.24
+  },
+  {
+   "i": 9,
+   "text": "for",
+   "start": 2.25,
+   "end": 2.63
+  },
+  {
+   "i": 10,
+   "text": "this",
+   "start": 2.64,
+   "end": 2.92
+  },
+  {
+   "i": 11,
+   "text": "winter?",
+   "start": 2.93,
+   "end": 3.36
+  },
+  {
+   "i": 12,
+   "text": "Start",
+   "start": 3.75,
+   "end": 4.02
+  },
+  {
+   "i": 13,
+   "text": "here.",
+   "start": 4.03,
+   "end": 4.43
+  },
+  {
+   "i": 14,
+   "text": "Hamilton",
+   "start": 4.95,
+   "end": 5.32
+  },
+  {
+   "i": 15,
+   "text": "County's",
+   "start": 5.33,
+   "end": 5.69
+  },
+  {
+   "i": 16,
+   "text": "median",
+   "start": 5.7,
+   "end": 6.07
+  },
+  {
+   "i": 17,
+   "text": "list",
+   "start": 6.08,
+   "end": 6.4
+  },
+  {
+   "i": 18,
+   "text": "price",
+   "start": 6.41,
+   "end": 6.74
+  },
+  {
+   "i": 19,
+   "text": "was",
+   "start": 6.75,
+   "end": 6.96
+  },
+  {
+   "i": 20,
+   "text": "$445,000",
+   "start": 6.97,
+   "end": 8.81
+  },
+  {
+   "i": 21,
+   "text": "in",
+   "start": 8.82,
+   "end": 8.88
+  },
+  {
+   "i": 22,
+   "text": "October,",
+   "start": 8.89,
+   "end": 9.46
+  },
+  {
+   "i": 23,
+   "text": "down",
+   "start": 9.95,
+   "end": 10.16
+  },
+  {
+   "i": 24,
+   "text": "6.3%",
+   "start": 10.17,
+   "end": 11.53
+  },
+  {
+   "i": 25,
+   "text": "from",
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "i": 26,
+   "text": "a",
+   "start": 11.71,
+   "end": 11.73
+  },
+  {
+   "i": 27,
+   "text": "year",
+   "start": 11.74,
+   "end": 11.99
+  },
+  {
+   "i": 28,
+   "text": "earlier.",
+   "start": 12.0,
+   "end": 12.52
+  },
+  {
+   "i": 29,
+   "text": "Buyers",
+   "start": 13.23,
+   "end": 13.58
+  },
+  {
+   "i": 30,
+   "text": "also",
+   "start": 13.59,
+   "end": 13.96
+  },
+  {
+   "i": 31,
+   "text": "have",
+   "start": 13.97,
+   "end": 14.24
+  },
+  {
+   "i": 32,
+   "text": "more",
+   "start": 14.25,
+   "end": 14.48
+  },
+  {
+   "i": 33,
+   "text": "homes",
+   "start": 14.49,
+   "end": 14.81
+  },
+  {
+   "i": 34,
+   "text": "to",
+   "start": 14.82,
+   "end": 14.91
+  },
+  {
+   "i": 35,
+   "text": "compare",
+   "start": 14.92,
+   "end": 15.5
+  },
+  {
+   "i": 36,
+   "text": "than",
+   "start": 15.51,
+   "end": 15.64
+  },
+  {
+   "i": 37,
+   "text": "they",
+   "start": 15.65,
+   "end": 15.73
+  },
+  {
+   "i": 38,
+   "text": "did",
+   "start": 15.74,
+   "end": 15.9
+  },
+  {
+   "i": 39,
+   "text": "last",
+   "start": 15.91,
+   "end": 16.19
+  },
+  {
+   "i": 40,
+   "text": "fall,",
+   "start": 16.2,
+   "end": 16.64
+  },
+  {
+   "i": 41,
+   "text": "so",
+   "start": 16.96,
+   "end": 17.08
+  },
+  {
+   "i": 42,
+   "text": "they",
+   "start": 17.09,
+   "end": 17.19
+  },
+  {
+   "i": 43,
+   "text": "notice",
+   "start": 17.2,
+   "end": 17.56
+  },
+  {
+   "i": 44,
+   "text": "fast",
+   "start": 17.57,
+   "end": 18.0
+  },
+  {
+   "i": 45,
+   "text": "when",
+   "start": 18.01,
+   "end": 18.13
+  },
+  {
+   "i": 46,
+   "text": "a",
+   "start": 18.14,
+   "end": 18.17
+  },
+  {
+   "i": 47,
+   "text": "price",
+   "start": 18.18,
+   "end": 18.57
+  },
+  {
+   "i": 48,
+   "text": "was",
+   "start": 18.58,
+   "end": 18.7
+  },
+  {
+   "i": 49,
+   "text": "set",
+   "start": 18.71,
+   "end": 19.21
+  },
+  {
+   "i": 50,
+   "text": "from",
+   "start": 19.22,
+   "end": 19.36
+  },
+  {
+   "i": 51,
+   "text": "last",
+   "start": 19.37,
+   "end": 19.6
+  },
+  {
+   "i": 52,
+   "text": "spring's",
+   "start": 19.61,
+   "end": 19.97
+  },
+  {
+   "i": 53,
+   "text": "headlines.",
+   "start": 19.98,
+   "end": 20.63
+  },
+  {
+   "i": 54,
+   "text": "A",
+   "start": 21.26,
+   "end": 21.32
+  },
+  {
+   "i": 55,
+   "text": "price",
+   "start": 21.33,
+   "end": 21.59
+  },
+  {
+   "i": 56,
+   "text": "built",
+   "start": 21.6,
+   "end": 21.82
+  },
+  {
+   "i": 57,
+   "text": "from",
+   "start": 21.83,
+   "end": 21.97
+  },
+  {
+   "i": 58,
+   "text": "today's",
+   "start": 21.98,
+   "end": 22.36
+  },
+  {
+   "i": 59,
+   "text": "comparable",
+   "start": 22.37,
+   "end": 22.79
+  },
+  {
+   "i": 60,
+   "text": "homes,",
+   "start": 22.8,
+   "end": 23.35
+  },
+  {
+   "i": 61,
+   "text": "on",
+   "start": 23.61,
+   "end": 23.74
+  },
+  {
+   "i": 62,
+   "text": "your",
+   "start": 23.75,
+   "end": 23.92
+  },
+  {
+   "i": 63,
+   "text": "street",
+   "start": 23.93,
+   "end": 24.49
+  },
+  {
+   "i": 64,
+   "text": "and",
+   "start": 24.5,
+   "end": 24.6
+  },
+  {
+   "i": 65,
+   "text": "in",
+   "start": 24.61,
+   "end": 24.71
+  },
+  {
+   "i": 66,
+   "text": "your",
+   "start": 24.72,
+   "end": 24.91
+  },
+  {
+   "i": 67,
+   "text": "home's",
+   "start": 24.92,
+   "end": 25.17
+  },
+  {
+   "i": 68,
+   "text": "condition,",
+   "start": 25.18,
+   "end": 25.79
+  },
+  {
+   "i": 69,
+   "text": "gives",
+   "start": 26.22,
+   "end": 26.43
+  },
+  {
+   "i": 70,
+   "text": "buyers",
+   "start": 26.44,
+   "end": 26.79
+  },
+  {
+   "i": 71,
+   "text": "a",
+   "start": 26.8,
+   "end": 26.82
+  },
+  {
+   "i": 72,
+   "text": "reason",
+   "start": 26.83,
+   "end": 27.12
+  },
+  {
+   "i": 73,
+   "text": "to",
+   "start": 27.13,
+   "end": 27.2
+  },
+  {
+   "i": 74,
+   "text": "book",
+   "start": 27.21,
+   "end": 27.45
+  },
+  {
+   "i": 75,
+   "text": "the",
+   "start": 27.46,
+   "end": 27.52
+  },
+  {
+   "i": 76,
+   "text": "showing.",
+   "start": 27.53,
+   "end": 27.96
+  },
+  {
+   "i": 77,
+   "text": "One",
+   "start": 28.77,
+   "end": 28.92
+  },
+  {
+   "i": 78,
+   "text": "note:",
+   "start": 28.93,
+   "end": 29.44
+  },
+  {
+   "i": 79,
+   "text": "these",
+   "start": 29.68,
+   "end": 29.87
+  },
+  {
+   "i": 80,
+   "text": "are",
+   "start": 29.88,
+   "end": 30.0
+  },
+  {
+   "i": 81,
+   "text": "asking",
+   "start": 30.01,
+   "end": 30.47
+  },
+  {
+   "i": 82,
+   "text": "prices,",
+   "start": 30.48,
+   "end": 31.02
+  },
+  {
+   "i": 83,
+   "text": "not",
+   "start": 31.28,
+   "end": 31.43
+  },
+  {
+   "i": 84,
+   "text": "what",
+   "start": 31.44,
+   "end": 31.57
+  },
+  {
+   "i": 85,
+   "text": "homes",
+   "start": 31.58,
+   "end": 31.89
+  },
+  {
+   "i": 86,
+   "text": "closed",
+   "start": 31.9,
+   "end": 32.27
+  },
+  {
+   "i": 87,
+   "text": "for.",
+   "start": 32.28,
+   "end": 32.62
+  },
+  {
+   "i": 88,
+   "text": "Call",
+   "start": 33.44,
+   "end": 33.66
+  },
+  {
+   "i": 89,
+   "text": "317-863-9011",
+   "start": 33.67,
+   "end": 36.81
+  },
+  {
+   "i": 90,
+   "text": "and",
+   "start": 36.82,
+   "end": 37.1
+  },
+  {
+   "i": 91,
+   "text": "ask",
+   "start": 37.11,
+   "end": 37.39
+  },
+  {
+   "i": 92,
+   "text": "for",
+   "start": 37.4,
+   "end": 37.53
+  },
+  {
+   "i": 93,
+   "text": "a",
+   "start": 37.54,
+   "end": 37.56
+  },
+  {
+   "i": 94,
+   "text": "winter",
+   "start": 37.57,
+   "end": 37.93
+  },
+  {
+   "i": 95,
+   "text": "pricing",
+   "start": 37.94,
+   "end": 38.32
+  },
+  {
+   "i": 96,
+   "text": "check",
+   "start": 38.33,
+   "end": 38.75
+  },
+  {
+   "i": 97,
+   "text": "on",
+   "start": 38.76,
+   "end": 38.94
+  },
+  {
+   "i": 98,
+   "text": "your",
+   "start": 38.95,
+   "end": 39.15
+  },
+  {
+   "i": 99,
+   "text": "home.",
+   "start": 39.16,
+   "end": 39.43
+  }
+ ],
+ "spoken": 117,
+ "aligned": 117
+}
