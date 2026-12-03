@@ -14,7 +14,15 @@ COMPS=("${@:-Reel Reel-4x5 Reel-short}")
 for comp in "${COMPS[@]}"; do
   name=${NAME[$comp]}
   echo "== $comp -> out/$name.mp4"
-  npx remotion render "$comp" "out/raw-$name.mp4" --log=error
+  if [ -n "${AUDIO_ONLY:-}" ] && [ -f "out/raw-$name.mp4" ]; then
+    # visuals unchanged: render just the audio and swap it into the existing raw render
+    acomp=$comp; [ "$comp" = "Reel-4x5" ] && acomp=Reel
+    npx remotion render "$acomp" "out/audio-$name.wav" --codec=wav --log=error
+    ffmpeg -v error -y -i "out/raw-$name.mp4" -i "out/audio-$name.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest "out/raw-$name.new.mp4"
+    mv "out/raw-$name.new.mp4" "out/raw-$name.mp4"
+  else
+    npx remotion render "$comp" "out/raw-$name.mp4" --log=error
+  fi
   # pass 1: measure
   stats=$(ffmpeg -hide_banner -nostats -i "out/raw-$name.mp4" -af loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
   mi=$(echo "$stats" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d["input_i"])')

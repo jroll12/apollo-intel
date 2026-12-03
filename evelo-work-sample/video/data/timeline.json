@@ -1279,123 +1279,78 @@
  "sfx": [
   {
    "file": "whoosh",
-   "at": 0,
-   "gain": 0.55
+   "at": 4.65,
+   "gain": 0.2
   },
   {
    "file": "whoosh",
-   "at": 4.6,
-   "gain": 0.4
+   "at": 12.93,
+   "gain": 0.2
   },
   {
    "file": "whoosh",
-   "at": 12.88,
-   "gain": 0.4
+   "at": 20.96,
+   "gain": 0.2
   },
   {
    "file": "whoosh",
-   "at": 20.91,
-   "gain": 0.4
+   "at": 28.47,
+   "gain": 0.2
   },
   {
    "file": "whoosh",
-   "at": 28.42,
-   "gain": 0.4
-  },
-  {
-   "file": "whoosh",
-   "at": 33.09,
-   "gain": 0.4
-  },
-  {
-   "file": "riser",
-   "at": 5.72,
-   "gain": 0.35
-  },
-  {
-   "file": "impact",
-   "at": 7.32,
-   "gain": 0.7
+   "at": 33.14,
+   "gain": 0.2
   },
   {
    "file": "tick",
    "at": 14.53,
-   "gain": 0.18
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 15.143,
-   "gain": 0.18
+   "at": 15.146,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 15.562,
-   "gain": 0.18
+   "at": 15.566,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 15.928,
-   "gain": 0.18
+   "at": 15.934,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 16.265,
-   "gain": 0.18
+   "at": 16.272,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 16.581,
-   "gain": 0.18
+   "at": 16.589,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 16.882,
-   "gain": 0.18
+   "at": 16.891,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 17.17,
-   "gain": 0.18
+   "at": 17.18,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 17.448,
-   "gain": 0.18
+   "at": 17.459,
+   "gain": 0.1
   },
   {
    "file": "tick",
-   "at": 17.718,
-   "gain": 0.18
-  },
-  {
-   "file": "tick",
-   "at": 17.98,
-   "gain": 0.18
-  },
-  {
-   "file": "tick",
-   "at": 18.235,
-   "gain": 0.18
-  },
-  {
-   "file": "tick",
-   "at": 18.485,
-   "gain": 0.18
-  },
-  {
-   "file": "tick",
-   "at": 18.73,
-   "gain": 0.18
-  },
-  {
-   "file": "impact",
-   "at": 18.93,
-   "gain": 0.45
-  },
-  {
-   "file": "shimmer",
-   "at": 33.89,
-   "gain": 0.35
+   "at": 17.73,
+   "gain": 0.1
   }
  ],
  "keyTimes": {

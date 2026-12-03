@@ -70,14 +70,10 @@ const nearestBeat = (s: number) => beats.reduce((a, b) => (Math.abs(b - s) < Mat
 // ---- SFX cues ----
 const w445 = findWord(/^\$445,000$/);
 const wCall = cue.cta;
+// Quiet, short cues only. The earlier kit (sub-bass impacts, long riser, long shimmer) made the mix boomy and washy.
 const sfx = [
-  { file: "whoosh", at: 0.0, gain: 0.55 },
-  ...scenes.slice(1).map((s) => ({ file: "whoosh", at: Math.max(0, s.start - 0.45), gain: 0.4 })),
-  { file: "riser", at: t(words[w445].start) - 1.6, gain: 0.35 },
-  { file: "impact", at: t(words[w445].start), gain: 0.7 },
-  ...Array.from({ length: 14 }, (_, i) => ({ file: "tick", at: scenes[2].start + 1.2 + 4.2 * Math.pow(i / 13, 0.75), gain: 0.18 })),
-  { file: "impact", at: scenes[2].start + 5.6, gain: 0.45 },
-  { file: "shimmer", at: t(words[wCall].start) + 0.1, gain: 0.35 },
+  ...scenes.slice(1).map((s) => ({ file: "whoosh", at: Math.max(0, s.start - 0.4), gain: 0.2 })),
+  ...Array.from({ length: 10 }, (_, i) => ({ file: "tick", at: scenes[2].start + 1.2 + 3.2 * Math.pow(i / 9, 0.75), gain: 0.1 })),
 ];
 
 const out = {
